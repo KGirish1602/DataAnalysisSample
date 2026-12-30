@@ -1,0 +1,4 @@
+group,stations,daily_entries,share_of_entries,morning_entry_share,morning_exit_share,evening_entry_share,evening_exit_share,sunday_ratio_median
+Home-end,41,354365.7,0.4603,0.4809,0.1619,0.2001,0.4683,0.6314
+Mixed,29,250648.0,0.3256,0.2564,0.3254,0.3663,0.311,0.773
+Work-end,13,164846.3,0.2141,0.1092,0.5357,0.5179,0.1376,0.3866

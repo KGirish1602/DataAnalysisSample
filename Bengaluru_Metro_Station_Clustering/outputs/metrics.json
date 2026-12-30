@@ -1,0 +1,17 @@
+{
+  "train_days": 10,
+  "test_days": 11,
+  "stations": 83,
+  "same_group_heldout": 0.9759036144578314,
+  "changed_group_heldout": [
+    "Madavara",
+    "Silk Institute"
+  ],
+  "refit_agreement_ari": 0.9152101060185127,
+  "same_group_august": 1.0,
+  "share_of_gap_closed": 0.5836756874718774,
+  "entries_outside_hours": 0.0013820900492530826,
+  "exits_outside_hours": 0.0009465032496967368,
+  "total_entries": 33837882,
+  "days_in_data": 48
+}
