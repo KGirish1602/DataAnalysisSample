@@ -1,0 +1,33 @@
+{
+  "matches": 50093,
+  "first_date": "1872-11-30",
+  "last_date": "2026-11-17",
+  "return_fixtures": 8623,
+  "return_fixtures_since_1960": 7609,
+  "train_matches": 24166,
+  "test_matches": 8808,
+  "test_hosted_matches": 5956,
+  "fair_2022_onwards": {
+    "return_fixtures": 742,
+    "goals": 0.3861185983827493,
+    "low": 0.30758293774212914,
+    "high": 0.4682577838827839
+  },
+  "venue_gain_log_loss": {
+    "gain": 0.0037170200549805623,
+    "low": -0.00025324605925373906,
+    "high": 0.007499881822522888
+  },
+  "forecast_home_win_pct": 53.17858115021702,
+  "actual_home_win_pct": 51.0073875083949,
+  "draws_predicted_as_most_likely": 0,
+  "actual_draw_pct_test": 22.797456857402363,
+  "adjusted_goals_if_elo_home_edge_0": {
+    "2000": 0.6486423863608292,
+    "2020": 0.4242485448462612
+  },
+  "adjusted_goals_if_elo_home_edge_50": {
+    "2000": 0.6579106430918725,
+    "2020": 0.432943020032119
+  }
+}

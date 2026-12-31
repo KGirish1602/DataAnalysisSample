@@ -1,0 +1,5 @@
+check,early,late,change,low,high
+All return fixtures,0.6596,0.3682,-0.2915,-0.3783,-0.2052
+World Cup qualifiers only,0.7061,0.38,-0.326,-0.4567,-0.1983
+Evenly matched teams (gap of 1 goal or less),0.5619,0.328,-0.2339,-0.3345,-0.1321
+Leaving out fixtures from 2020 and 2021,0.6596,0.3861,-0.2735,-0.3702,-0.1791

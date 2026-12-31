@@ -1,0 +1,5 @@
+model,log_loss,accuracy_pct
+Past averages only,1.0542,46.9119
+Venue only,1.0472,46.5486
+Team ratings only,0.8757,60.1045
+Team ratings and venue,0.872,60.1612
