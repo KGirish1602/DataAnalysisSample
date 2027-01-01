@@ -1,0 +1,24 @@
+feature,drug_mean,placebo_mean,std_difference
+Bile duct stones,0.03051,0.06189,-0.14966
+Biliary stent,0.04068,0.07492,-0.14688
+Age,44.47119,46.03583,-0.11773
+Contrast injected in pancreas,0.08475,0.11726,-0.10789
+Trial risk score,2.42373,2.34039,0.09461
+Sphincter of Oddi dysfunction,0.84068,0.80456,0.09450
+Duct brushing,0.00339,0.00000,0.08234
+Female,0.77627,0.80456,-0.06943
+Pancreatic stent placed,0.83729,0.81107,0.06879
+Pancreatic sphincterotomy,0.58644,0.55375,0.06597
+Biliary sphincterotomy,0.58644,0.55700,0.05942
+Trainee took part,0.48475,0.45603,0.05747
+Acinarisation,0.05085,0.03909,0.05667
+Difficult cannulation,0.27119,0.25081,0.04632
+Balloon dilation,0.00339,0.00651,-0.04445
+Recurrent pancreatitis,0.29153,0.30619,-0.03198
+Takes aspirin,0.08844,0.09772,-0.03191
+Pre-cut needed,0.05085,0.05537,-0.02015
+Pressure test (manometry),0.52881,0.52117,0.01528
+Outpatient,0.96271,0.96091,0.00938
+Ampullectomy,0.03051,0.02932,0.00699
+Cancer of duct or pancreas,0.00339,0.00326,0.00230
+Earlier post-ERCP pancreatitis,0.15932,0.15961,-0.00078

@@ -1,0 +1,5 @@
+model,log_loss,brier,auc
+Same risk for everyone,0.38874,0.11401,0.50000
+Arm only,0.38412,0.11296,0.54352
+Arm and trial risk score,0.37649,0.11126,0.63651
+Arm and all 23 patient facts,0.37906,0.11149,0.62137
