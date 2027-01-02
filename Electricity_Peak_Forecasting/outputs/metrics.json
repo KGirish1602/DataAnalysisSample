@@ -1,0 +1,101 @@
+{
+  "data": {
+    "half_hours": 52608,
+    "days": 1096,
+    "mean_demand": 4665.432825621312,
+    "max_demand": 9345.004346,
+    "max_time": "2014-01-16 17:00:00+11:00",
+    "level_99": 6981.481577680001,
+    "share_above_99": 0.2529183166545741,
+    "hot_days": 30,
+    "hot_days_2014": 10,
+    "peak_mild": 5104.6073288875,
+    "peak_hot": 7771.1490250666675,
+    "top20_hot": 19,
+    "top20_min_tmax": 28.6,
+    "median_peak_hour": 18.0,
+    "max_peak_before_2014": 8897.406016
+  },
+  "settings": {
+    "Linear, no weather": "alpha=10",
+    "Boosted trees, no weather": "depth=3, trees=400",
+    "Linear + weather": "alpha=1",
+    "Boosted trees + weather": "depth=2, trees=400"
+  },
+  "range_width": 355.5043473693414,
+  "range_coverage": 0.915068493150685,
+  "range_coverage_hot": 0.5,
+  "gain_weather": [
+    89.9283083464182,
+    198.079615647336
+  ],
+  "gain_no_weather_vs_last_week": [
+    124.07440333974334,
+    291.34497224981135
+  ],
+  "gain_linear_vs_boosted": [
+    1.9904163351128246,
+    36.873229922524374
+  ],
+  "gain_linear_vs_boosted_no_weather": [
+    5.657845200304598,
+    64.73500932529862
+  ],
+  "record_days": [
+    {
+      "date": "2014-01-16",
+      "tmax": 43.2,
+      "actual": 9345.004346,
+      "Same as yesterday": 9177.872914,
+      "Same day last week": 5969.137482,
+      "Linear, no weather": 7704.700181613432,
+      "Boosted trees, no weather": 5805.930965193419,
+      "Linear + weather": 9773.182676644268,
+      "Boosted trees + weather": 8249.208969991183
+    },
+    {
+      "date": "2014-01-17",
+      "tmax": 43.1,
+      "actual": 9283.478206,
+      "Same as yesterday": 9345.004346,
+      "Same day last week": 7037.339106,
+      "Linear, no weather": 7520.373505084188,
+      "Boosted trees, no weather": 6090.839993048416,
+      "Linear + weather": 9304.010887275295,
+      "Boosted trees + weather": 8177.756011340999
+    },
+    {
+      "date": "2014-01-28",
+      "tmax": 41.4,
+      "actual": 9216.343836,
+      "Same as yesterday": 6728.811,
+      "Same day last week": 5253.82918,
+      "Linear, no weather": 6915.509290629463,
+      "Boosted trees, no weather": 7526.713848738647,
+      "Linear + weather": 8895.864850684427,
+      "Boosted trees + weather": 8581.451328220242
+    },
+    {
+      "date": "2014-01-15",
+      "tmax": 41.5,
+      "actual": 9177.872914,
+      "Same as yesterday": 9107.072566,
+      "Same day last week": 5002.609398,
+      "Linear, no weather": 7614.099752744715,
+      "Boosted trees, no weather": 6732.34129677223,
+      "Linear + weather": 9550.031858111666,
+      "Boosted trees + weather": 8437.544269528764
+    },
+    {
+      "date": "2014-01-14",
+      "tmax": 42.4,
+      "actual": 9107.072566,
+      "Same as yesterday": 7219.620338,
+      "Same day last week": 4600.629338,
+      "Linear, no weather": 6922.478575902186,
+      "Boosted trees, no weather": 6918.997876750497,
+      "Linear + weather": 9330.413635150035,
+      "Boosted trees + weather": 8567.666654537972
+    }
+  ]
+}

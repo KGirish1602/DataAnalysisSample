@@ -1,0 +1,7 @@
+forecast,mae,mape,rmse,worst_miss,mae_hot,bias_hot,top10_found
+Same as yesterday,443.39,8.03,653.84,3994.47,892.51,-618.14,6
+Same day last week,496.78,8.66,861.98,4506.44,2533.49,-2325.41,0
+"Linear, no weather",296.03,5.2,468.45,2300.83,1491.63,-1491.63,6
+"Boosted trees, no weather",329.02,5.81,545.81,3539.07,1794.4,-1794.4,4
+Linear + weather,156.42,2.82,214.29,987.72,357.72,-37.29,8
+Boosted trees + weather,174.18,3.07,247.73,1105.72,684.31,-522.59,7
